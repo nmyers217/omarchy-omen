@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+set_pwm_enable() {
+  local val="$1"
+  local wrote=0
+  for f in /sys/devices/platform/hp-wmi/hwmon/hwmon*/pwm1_enable; do
+    if [ -w "$f" ]; then
+      printf '%s\n' "$val" > "$f"
+      wrote=1
+    fi
+  done
+  if [ "$wrote" -eq 0 ]; then
+    echo "No writable hp-wmi pwm1_enable found" >&2
+    exit 1
+  fi
+}
+
+case "${1:-}" in
+  fan-auto)
+    set_pwm_enable 2
+    ;;
+  fan-max)
+    set_pwm_enable 0
+    ;;
+  powerd-on)
+    systemctl start nvidia-powerd
+    ;;
+  powerd-off)
+    systemctl stop nvidia-powerd
+    ;;
+  *)
+    echo "Usage: omen-ctl <fan-auto|fan-max|powerd-on|powerd-off>" >&2
+    exit 2
+    ;;
+esac

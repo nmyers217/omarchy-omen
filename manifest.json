@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "nmyers217.omen",
+  "name": "OMEN Control",
+  "version": "1.0.0",
+  "author": "Nick Myers",
+  "description": "HP OMEN & Victus performance profiles, NVIDIA GPU telemetry, fan control, and Dynamic Boost",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "OMEN Control",
+    "description": "HP OMEN & Victus performance profiles, NVIDIA GPU telemetry, fan control, and Dynamic Boost",
+    "category": "System",
+    "defaultSection": "right",
+    "allowMultiple": false
+  }
+}
