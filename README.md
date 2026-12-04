@@ -4,6 +4,8 @@ A native [Omarchy](https://omarchy.org/) shell bar plugin (`nmyers217.omen`) tha
 
 Follows your live Omarchy theme, pops out of the top bar with full keyboard navigation, and stays completely quiet when closed.
 
+![OMEN Control panel in Omarchy](assets/screenshot.png)
+
 ## Features
 
 - **Performance Mode Switcher (`Quiet` / `Balanced` / `Performance`)** — drives `power-profiles-daemon` and `hp-wmi` (`platform_profile`) directly with arrow-key + Enter support.
