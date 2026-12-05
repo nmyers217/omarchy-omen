@@ -30,7 +30,7 @@ omarchy plugin add https://github.com/nmyers217/omarchy-omen.git --enable
 Performance mode switching is passwordless out of the box via D-Bus. By default, **Fans: Max** and **Dynamic Boost** prompt via `pkexec`. To make them instant one-click toggles, install the scoped `omen-ctl` helper (restricted strictly to `fan-auto`, `fan-max`, `powerd-on`, `powerd-off`):
 
 ```bash
-~/.config/omarchy/plugins/nmyers217.omen/install-omen-ctl.sh
+sudo ~/.config/omarchy/plugins/nmyers217.omen/install-omen-ctl.sh
 ```
 
 ### Optional: Hyprland Hotkey
