@@ -1,5 +1,11 @@
-#!/usr/bin/env bash
+#!/usr/bin/bash
 set -euo pipefail
+export PATH="/usr/sbin:/usr/bin:/sbin:/bin"
+
+if [ "$#" -ne 1 ]; then
+  echo "Usage: omen-ctl <fan-auto|fan-max|powerd-on|powerd-off>" >&2
+  exit 2
+fi
 
 set_pwm_enable() {
   local val="$1"
