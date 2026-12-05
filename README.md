@@ -47,6 +47,18 @@ Then reload Hyprland:
 hyprctl reload && hyprctl configerrors
 ```
 
+## Removal
+
+```bash
+omarchy plugin remove nmyers217.omen
+```
+
+If you installed the optional passwordless `omen-ctl` helper, remove it as well:
+
+```bash
+sudo rm -f /usr/local/bin/omen-ctl /etc/sudoers.d/omen-ctl
+```
+
 ## License
 
 MIT
